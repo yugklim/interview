@@ -8,13 +8,14 @@ namespace interview
 {
     public class Transaction
     {
-        public Transaction(string v)
+        public Transaction(string v, Card card)
         {
             Type = v;
+            Card = card;
         }
 
         public string Type { get; }
-
+        public Card Card { get; private set; }
         public double Amnt { get; set; }
 
         public double AuthrsationAmnt { get; set; }

@@ -10,7 +10,7 @@ namespace interview
     {
         static void Main(string[] args)
         {
-            Transaction tr = new Transaction("Sale");
+            Transaction tr = new Transaction("Sale", null);
             double amount = X(tr);
             amount = 5.1;
         }
